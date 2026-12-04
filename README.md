@@ -57,6 +57,12 @@
 <td><a href="practical_notebooks/Practical for Implementing the Nearest Neighbour and k-Nearest Neighbour classifiers.ipynb">Practical for Implementing the Nearest Neighbour and k-Nearest Neighbour classifiers.ipynb</a></td>
 <td><a href="practical_notebooks/Practical for Implementing the Nearest Neighbour and k-Nearest Neighbour classifiers_Exercise_Solutions.ipynb">Practical for Implementing the Nearest Neighbour and k-Nearest Neighbour classifiers_Exercise_Solutions.ipynb</td>
 </tr>
+<tr>
+<td>8</td>
+<td><strong>Implement linear regression and multivariate regression.</strong>Implement simple linear regression by the method of least squares and obtain the parameters in closed form. Derive and implement the normal equation for multivariate regression in vectorised form. Implement gradient descent for both cases: code the squared-error cost function $J(\theta)$, plot its surface and contours, and compare the parameters obtained by gradient descent with the closed-form solution. Study the effect of the learning rate and of feature scaling on convergence. Evaluate the fitted models using MSE, RMSE and $R^2$ and analyse the residuals.</td>
+<td><a href="practical_notebooks/Practical_for_Implementing_linear_regression_and_multivariate_regression.ipynb">Practical_for_Implementing_linear_regression_and_multivariate_regression.ipynb</a></td>
+<td><a href="practical_notebooks/Practical_for_Implementing_linear_regression_and_multivariate_regression_Exercise_Solutions.ipynb">Practical_for_Implementing_linear_regression_and_multivariate_regression_Exercise_Solutions.ipynb</td>
+</tr>
 </table>
 
 
