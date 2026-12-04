@@ -49,7 +49,13 @@
 <td>6</td>
 <td><strong>Implement Principal Component Analysis and Linear Discriminant Analysis for dimensionality reduction.</strong> Implement PCA from scratch, both by eigen-decomposition of the covariance matrix and by the singular value decomposition; plot the explained-variance (scree) curve and select the number of components; project the data onto the leading components, reconstruct it and measure the reconstruction error. Implement Linear Discriminant Analysis using Fisher's criterion for the two-class case and extend it to the multi-class case. Plot the PCA and the LDA projections of the same dataset, and compare the classification accuracy obtained after each reduction.</td>
 <td><a href="practical_notebooks/PCA_and_LDA_for_dimensionality_reduction.ipynb">PCA_and_LDA_for_dimensionality_reduction.ipynb</a></td>
-<td><i>Will be uploaded soon.</i></td>
+<td><a href="practical_notebooks/PCA_and_LDA_for_dimensionality_reduction_Exercise_Solutions.ipynb">PCA_and_LDA_for_dimensionality_reduction_Exercise_Solutions.ipynb</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Implement linear regression and multivariate regression.</strong> Implement simple linear regression by the method of least squares and obtain the parameters in closed form. Derive and implement the normal equation for multivariate regression in vectorised form. Implement gradient descent for both cases: code the squared-error cost function $J(\theta)$, plot its surface and contours, and compare the parameters obtained by gradient descent with the closed-form solution. Study the effect of the learning rate and of feature scaling on convergence. Evaluate the fitted models using MSE, RMSE and $R^2$ and analyse the residuals.</td>
+<td><a href="practical_notebooks/Practical for Implementing the Nearest Neighbour and k-Nearest Neighbour classifiers.ipynb">Practical for Implementing the Nearest Neighbour and k-Nearest Neighbour classifiers.ipynb</a></td>
+<td><a href="practical_notebooks/Practical for Implementing the Nearest Neighbour and k-Nearest Neighbour classifiers_Exercise_Solutions.ipynb">Practical for Implementing the Nearest Neighbour and k-Nearest Neighbour classifiers_Exercise_Solutions.ipynb</td>
 </tr>
 </table>
 
