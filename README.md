@@ -63,6 +63,12 @@
 <td><a href="practical_notebooks/Practical_for_Implementing_linear_regression_and_multivariate_regression.ipynb">Practical_for_Implementing_linear_regression_and_multivariate_regression.ipynb</a></td>
 <td><a href="practical_notebooks/Practical_for_Implementing_linear_regression_and_multivariate_regression_Exercise_Solutions.ipynb">Practical_for_Implementing_linear_regression_and_multivariate_regression_Exercise_Solutions.ipynb</td>
 </tr>
+<tr>
+<td>9</td>
+<td><strong>Implement a decision tree classifier and demonstrate the effect of overfitting on generalisation.</strong>Implement a decision tree classifier from scratch using entropy with information gain, and again using the Gini index, handling continuous-valued attributes by threshold splits. Display the induced tree and plot its decision boundary. Grow the tree to full depth to demonstrate overfitting, then apply a depth limit and post-pruning; plot the training and test error against tree size to show the effect on generalisation. Compare the results with a library implementation.</td>
+<td><a href="practical_notebooks/Practical_for_Implement_a_decision_tree_classifier_and_demonstrate_the_effect_of_overfitting_on_generalisation.ipynb">Practical_for_Implement_a_decision_tree_classifier_and_demonstrate_the_effect_of_overfitting_on_generalisation.ipynb</a></td>
+<td><a href="practical_notebooks/Practical_for_Implement_a_decision_tree_classifier_and_demonstrate_the_effect_of_overfitting_on_generalisation_Exercise_Solutions.ipynb">Practical_for_Implement_a_decision_tree_classifier_and_demonstrate_the_effect_of_overfitting_on_generalisation_Exercise_Solutions.ipynb</td>
+</tr>
 </table>
 
 
