@@ -69,6 +69,12 @@
 <td><a href="practical_notebooks/Practical_for_Implement_a_decision_tree_classifier_and_demonstrate_the_effect_of_overfitting_on_generalisation.ipynb">Practical_for_Implement_a_decision_tree_classifier_and_demonstrate_the_effect_of_overfitting_on_generalisation.ipynb</a></td>
 <td><a href="practical_notebooks/Practical_for_Implement_a_decision_tree_classifier_and_demonstrate_the_effect_of_overfitting_on_generalisation_Exercise_Solutions.ipynb">Practical_for_Implement_a_decision_tree_classifier_and_demonstrate_the_effect_of_overfitting_on_generalisation_Exercise_Solutions.ipynb</td>
 </tr>
+<tr>
+<td>10</td>
+<td><strong>Implement logistic regression and the Naive Bayes classifier and compare them.</strong>Implement binary logistic regression from scratch: the sigmoid function, the cross-entropy loss, the analytical gradient and gradient descent; plot the decision boundary and the loss curve, and extend the implementation to the multi-class case using softmax. Implement the Naive Bayes classifier from scratch, using Gaussian class-conditional densities for continuous attributes and multinomial estimates for discrete attributes, with the class priors and Bayes rule of Practical 2 and Laplace smoothing. Apply both classifiers to the Iris dataset and compare their accuracy, decision boundaries and behaviour on small training sets.</td>
+<td><a href="practical_notebooks/Practical_for_Implementing_logistic_regression_and_the_Naive_Bayes_classifier_and_compare_them.ipynb">Practical_for_Implementing_logistic_regression_and_the_Naive_Bayes_classifier_and_compare_them.ipynb</a></td>
+<td><a href="practical_notebooks/Practical_for_Implementing_logistic_regression_and_the_Naive_Bayes_classifier_and_compare_them_Exercise_Solutions.ipynb">Practical_for_Implementing_logistic_regression_and_the_Naive_Bayes_classifier_and_compare_them_Exercise_Solutions.ipynb</td>
+</tr>
 </table>
 
 
